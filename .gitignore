@@ -1,0 +1,29 @@
+# Dependencies
+backend/node_modules/
+dental-chart-app/node_modules/
+
+# Environment files (don't commit secrets!)
+.env
+backend/.env
+dental-chart-app/.env
+
+# Production builds
+dental-chart-app/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sql
+
+# Render
+.render.yaml
